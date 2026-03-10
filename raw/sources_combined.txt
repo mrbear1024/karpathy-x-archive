@@ -1,0 +1,215 @@
+
+
+### SOURCE https://r.jina.ai/http://x.com/karpathy
+Title: Andrej Karpathy (@karpathy) / X
+
+URL Source: http://x.com/karpathy
+
+Published Time: Tue, 10 Mar 2026 08:03:15 GMT
+
+Markdown Content:
+[![Image 1: Opens profile photo](https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_200x200.jpg)](https://x.com/karpathy/photo)
+
+Andrej Karpathy
+
+@karpathy
+
+I like to train large deep neural nets. Previously Director of AI @ Tesla, founding team @ OpenAI, PhD @ Stanford.
+
+Andrej Karpathy’s posts
+-----------------------
+
+Pinned
+
+The hottest new programming language is English
+
+Agency > Intelligence I had this intuitively wrong for decades, I think due to a pervasive cultural veneration of intelligence, various entertainment/media, obsession with IQ etc. Agency is significantly more powerful and significantly more scarce. Are you hiring for agency? Are
+
+Quote
+
+Garry Tan
+
+![Image 2](https://pbs.twimg.com/profile_images/1623777064821358592/9CApQWXe_bigger.png)
+
+@garrytan
+
+Feb 24, 2025
+
+Intelligence is on tap now so agency is even more important x.com/hvpandya/statu…
+
+There's a new kind of coding I call "vibe coding", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It's possible because the LLMs (e.g. Cursor Composer w Sonnet) are getting too good. Also I just talk to Composer with SuperWhisper
+
+![Image 3: ⚡️](https://abs-0.twimg.com/emoji/v2/svg/26a1.svg) Excited to share that I am starting an AI+Education company called Eureka Labs. The announcement: --- We are Eureka Labs and we are building a new kind of school that is AI native. How can we approach an ideal experience for learning something new? For example, in the case
+
+[![Image 4: Image](https://pbs.twimg.com/media/GSn-7tKbIAM8J7W?format=jpg&name=small)](https://x.com/karpathy/status/1813263734707790301/photo/1)
+
+I wrote a quick new post on "Digital Hygiene". Basically there are some no-brainer decisions you can make in your life to dramatically improve the privacy and security of your computing and this post goes over some of them. Blog post link in the reply, but copy pasting below
+
+[![Image 5: Image](https://pbs.twimg.com/media/GmVqqZHa8AAe-yI?format=jpg&name=small)](https://x.com/karpathy/status/1902046003567718810/photo/1)
+
+I took delivery of a beautiful new shiny HW4 Tesla Model X today, so I immediately took it out for an FSD test drive, a bit like I used to do almost daily for 5 years. Basically... I'm amazed - it drives really, really well, smooth, confident, noticeably better than what I'm used
+
+TikTok is scary good. It's digital crack. First time I feel attacked by AI in the brain.
+
+Some personal news: I am joining OpenAI (again :)). Like many others both in/out of AI, I am very inspired by the impact of their work and I have personally benefited greatly from it. The future potential is especially exciting; it is a great pleasure to jump back in and build!![Image 6: 🪄](https://abs-0.twimg.com/emoji/v2/svg/1fa84.svg)
+
+Plan is to throw a party in the Andromeda galaxy 1B years from now. Everyone welcome, except for those who litter
+
+It’s been a great pleasure to help Tesla towards its goals over the last 5 years and a difficult decision to part ways. In that time, Autopilot graduated from lane keeping to city streets and I look forward to seeing the exceptionally strong Autopilot team continue that momentum.
+
+Excited to release new repo: nanochat! (it's among the most unhinged I've written). Unlike my earlier similar repo nanoGPT which only covered pretraining, nanochat is a minimal, from scratch, full-stack training/inference pipeline of a simple ChatGPT clone in a single,
+
+[![Image 7: Image](https://pbs.twimg.com/media/G3JjbtjbIAAQdaz?format=png&name=small)](https://x.com/karpathy/status/1977755427569111362/photo/1)
+
+I just vibe coded a whole iOS app in Swift (without having programmed in Swift before, though I learned some in the process) and now ~1 hour later it's actually running on my physical phone. It was so ez... I had my hand held through the entire process. Very cool.
+
+TV in the 90s: you turn it on, you watch. TV 2025: - turn on, wait for it to load - popup: TV wants to update, 1.5GB. No. - scroll sideways, find prime video app or etc - popup: now app wants to update, 500MB. No!! - App launching... App loading… - select account screen - ![Image 8: 🫠](https://abs-0.twimg.com/emoji/v2/svg/1fae0.svg)
+
+Hi everyone yes, I left OpenAI yesterday. First of all nothing "happened" and it’s not a result of any particular event, issue or drama (but please keep the conspiracy theories coming as they are highly entertaining :)). Actually, being at OpenAI over the last ~year has been
+
+![Image 9: 🔥](https://abs-0.twimg.com/emoji/v2/svg/1f525.svg) New (1h56m) video lecture: "Let's build GPT: from scratch, in code, spelled out." [youtube.com/watch?v=kCc8Fm](https://t.co/2pKsvgi3dE) We build and train a Transformer following the "Attention Is All You Need" paper in the language modeling setting and end up with the core of nanoGPT.
+
+[![Image 10: Image](https://pbs.twimg.com/media/FmsIikeagAA_RFk?format=jpg&name=small)](https://x.com/karpathy/status/1615398117683388417/photo/1)
+
+
+### SOURCE https://r.jina.ai/http://x.com/karpathy/with_replies
+Title: Posts with replies by Andrej Karpathy (@karpathy) / X
+
+URL Source: http://x.com/karpathy/with_replies
+
+Published Time: Tue, 10 Mar 2026 08:19:07 GMT
+
+Markdown Content:
+10K posts
+
+[![Image 1: Opens profile photo](https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_200x200.jpg)](https://x.com/karpathy/photo)
+
+Andrej Karpathy
+
+@karpathy
+
+I like to train large deep neural nets. Previously Director of AI @ Tesla, founding team @ OpenAI, PhD @ Stanford.
+
+Stanford
+
+[karpathy.ai](https://t.co/0EcFthjJXM)
+[Joined April 2009](https://x.com/karpathy/about)
+
+[1,060 Following](https://x.com/karpathy/following)
+
+[1.9M Followers](https://x.com/karpathy/verified_followers)
+
+[Posts](https://x.com/karpathy)
+
+[Replies](https://x.com/karpathy/with_replies)
+
+[Highlights](https://x.com/karpathy/highlights)
+
+[Articles](https://x.com/karpathy/articles)
+
+[Media](https://x.com/karpathy/media)
+
+@karpathy hasn’t posted
+
+When they do, their posts will show up here.
+
+New to X?
+---------
+
+Sign up now to get your own personalized timeline!
+
+[Create account](https://x.com/i/flow/signup)
+
+By signing up, you agree to the [Terms of Service](https://x.com/tos) and [Privacy Policy](https://x.com/privacy), including [Cookie Use.](https://help.x.com/rules-and-policies/twitter-cookies)
+
+[Terms of Service](https://x.com/tos)
+
+|
+
+[Privacy Policy](https://x.com/privacy)
+
+|
+
+[Cookie Policy](https://support.x.com/articles/20170514)
+
+|
+
+[Accessibility](https://help.x.com/resources/accessibility)
+
+|
+
+[Ads info](https://business.x.com/en/help/troubleshooting/how-twitter-ads-work.html?ref=web-twc-ao-gbl-adsinfo&utm_source=twc&utm_medium=web&utm_campaign=ao&utm_content=adsinfo)
+
+|
+
+© 2026 X Corp.
+
+
+### SOURCE https://r.jina.ai/http://x.com/karpathy/media
+Title: Andrej Karpathy (@karpathy) / X
+
+URL Source: http://x.com/karpathy/media
+
+Markdown Content:
+[![Image 1: Opens profile photo](https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_200x200.jpg)](https://x.com/karpathy/photo)
+
+Andrej Karpathy
+
+@karpathy
+
+I like to train large deep neural nets. Previously Director of AI @ Tesla, founding team @ OpenAI, PhD @ Stanford.
+
+Andrej Karpathy’s posts
+-----------------------
+
+Pinned
+
+The hottest new programming language is English
+
+Agency > Intelligence I had this intuitively wrong for decades, I think due to a pervasive cultural veneration of intelligence, various entertainment/media, obsession with IQ etc. Agency is significantly more powerful and significantly more scarce. Are you hiring for agency? Are
+
+Quote
+
+Garry Tan
+
+![Image 2](https://pbs.twimg.com/profile_images/1623777064821358592/9CApQWXe_bigger.png)
+
+@garrytan
+
+Feb 24, 2025
+
+Intelligence is on tap now so agency is even more important x.com/hvpandya/statu…
+
+There's a new kind of coding I call "vibe coding", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It's possible because the LLMs (e.g. Cursor Composer w Sonnet) are getting too good. Also I just talk to Composer with SuperWhisper
+
+![Image 3: ⚡️](https://abs-0.twimg.com/emoji/v2/svg/26a1.svg) Excited to share that I am starting an AI+Education company called Eureka Labs. The announcement: --- We are Eureka Labs and we are building a new kind of school that is AI native. How can we approach an ideal experience for learning something new? For example, in the case
+
+[![Image 4: Image](https://pbs.twimg.com/media/GSn-7tKbIAM8J7W?format=jpg&name=small)](https://x.com/karpathy/status/1813263734707790301/photo/1)
+
+I wrote a quick new post on "Digital Hygiene". Basically there are some no-brainer decisions you can make in your life to dramatically improve the privacy and security of your computing and this post goes over some of them. Blog post link in the reply, but copy pasting below
+
+[![Image 5: Image](https://pbs.twimg.com/media/GmVqqZHa8AAe-yI?format=jpg&name=small)](https://x.com/karpathy/status/1902046003567718810/photo/1)
+
+I took delivery of a beautiful new shiny HW4 Tesla Model X today, so I immediately took it out for an FSD test drive, a bit like I used to do almost daily for 5 years. Basically... I'm amazed - it drives really, really well, smooth, confident, noticeably better than what I'm used
+
+TikTok is scary good. It's digital crack. First time I feel attacked by AI in the brain.
+
+Some personal news: I am joining OpenAI (again :)). Like many others both in/out of AI, I am very inspired by the impact of their work and I have personally benefited greatly from it. The future potential is especially exciting; it is a great pleasure to jump back in and build!![Image 6: 🪄](https://abs-0.twimg.com/emoji/v2/svg/1fa84.svg)
+
+Plan is to throw a party in the Andromeda galaxy 1B years from now. Everyone welcome, except for those who litter
+
+It’s been a great pleasure to help Tesla towards its goals over the last 5 years and a difficult decision to part ways. In that time, Autopilot graduated from lane keeping to city streets and I look forward to seeing the exceptionally strong Autopilot team continue that momentum.
+
+Excited to release new repo: nanochat! (it's among the most unhinged I've written). Unlike my earlier similar repo nanoGPT which only covered pretraining, nanochat is a minimal, from scratch, full-stack training/inference pipeline of a simple ChatGPT clone in a single,
+
+[![Image 7: Image](https://pbs.twimg.com/media/G3JjbtjbIAAQdaz?format=png&name=small)](https://x.com/karpathy/status/1977755427569111362/photo/1)
+
+I just vibe coded a whole iOS app in Swift (without having programmed in Swift before, though I learned some in the process) and now ~1 hour later it's actually running on my physical phone. It was so ez... I had my hand held through the entire process. Very cool.
+
+TV in the 90s: you turn it on, you watch. TV 2025: - turn on, wait for it to load - popup: TV wants to update, 1.5GB. No. - scroll sideways, find prime video app or etc - popup: now app wants to update, 500MB. No!! - App launching... App loading… - select account screen - ![Image 8: 🫠](https://abs-0.twimg.com/emoji/v2/svg/1fae0.svg)
+
+Hi everyone yes, I left OpenAI yesterday. First of all nothing "happened" and it’s not a result of any particular event, issue or drama (but please keep the conspiracy theories coming as they are highly entertaining :)). Actually, being at OpenAI over the last ~year has been
+
+![Image 9: 🔥](https://abs-0.twimg.com/emoji/v2/svg/1f525.svg) New (1h56m) video lecture: "Let's build GPT: from scratch, in code, spelled out." [youtube.com/watch?v=kCc8Fm](https://t.co/2pKsvgi3dE) We build and train a Transformer following the "Attention Is All You Need" paper in the language modeling setting and end up with the core of nanoGPT.
+
+[![Image 10: Image](https://pbs.twimg.com/media/FmsIikeagAA_RFk?format=jpg&name=small)](https://x.com/karpathy/status/1615398117683388417/photo/1)

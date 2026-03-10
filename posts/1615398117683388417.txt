@@ -1,0 +1,68 @@
+Title: Andrej Karpathy on X: "🔥 New (1h56m) video lecture: "Let's build GPT: from scratch, in code, spelled out."
+https://t.co/2pKsvgi3dE 
+We build and train a Transformer following the "Attention Is All You Need" paper in the language modeling setting and end up with the core of nanoGPT. https://t.co/6dzimsYPB9" / X
+
+URL Source: http://x.com/karpathy/status/1615398117683388417
+
+Markdown Content:
+Don’t miss what’s happening
+
+People on X are the first to know.
+
+[Log in](https://x.com/login)
+
+[Sign up](https://x.com/i/flow/signup)
+
+[](https://x.com/)
+------------------
+
+Post
+----
+
+Conversation
+------------
+
+[Andrej Karpathy](https://x.com/karpathy)
+
+[@karpathy](https://x.com/karpathy)
+
+![Image 1: 🔥](https://abs-0.twimg.com/emoji/v2/svg/1f525.svg) New (1h56m) video lecture: "Let's build GPT: from scratch, in code, spelled out." [youtube.com/watch?v=kCc8Fm](https://t.co/2pKsvgi3dE) We build and train a Transformer following the "Attention Is All You Need" paper in the language modeling setting and end up with the core of nanoGPT.
+
+[![Image 2: Image](https://pbs.twimg.com/media/FmsIikeagAA_RFk?format=jpg&name=small)](https://x.com/karpathy/status/1615398117683388417/photo/1)
+
+[5:18 PM · Jan 17, 2023](https://x.com/karpathy/status/1615398117683388417)
+
+[5.3M Views](https://x.com/karpathy/status/1615398117683388417/analytics)
+
+New to X?
+---------
+
+Sign up now to get your own personalized timeline!
+
+[Create account](https://x.com/i/flow/signup)
+
+By signing up, you agree to the [Terms of Service](https://x.com/tos) and [Privacy Policy](https://x.com/privacy), including [Cookie Use.](https://help.x.com/rules-and-policies/twitter-cookies)
+
+Something went wrong. Try reloading.
+
+[Terms of Service](https://x.com/tos)
+
+|
+
+[Privacy Policy](https://x.com/privacy)
+
+|
+
+[Cookie Policy](https://support.x.com/articles/20170514)
+
+|
+
+[Accessibility](https://help.x.com/resources/accessibility)
+
+|
+
+[Ads info](https://business.x.com/en/help/troubleshooting/how-twitter-ads-work.html?ref=web-twc-ao-gbl-adsinfo&utm_source=twc&utm_medium=web&utm_campaign=ao&utm_content=adsinfo)
+
+|
+
+© 2026 X Corp.
